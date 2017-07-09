@@ -12,4 +12,4 @@ The primary goals of this framework are:
 The framework has similarities to .NET's built-in StringValidatorAttribute and other similar attributes, and in fact I thought I had found an out-of-the-box solution to what I wanted, but alas, this attribute is usable only for custom configuration sections. It could not be used for our own custom codes.
 
 
-[Next: Setting Up the Page](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Setting-Up-the-Page)
+[Next: Defining the Rules](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Defining-the-Validation-Rules)
