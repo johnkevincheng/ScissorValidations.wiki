@@ -76,3 +76,7 @@ The HTML should look like this:
 				OnClick="submitButton_Click" />
 		</div>
 	</div>
+
+[Previous: Defining the Validation Rules](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Defining-the-Validation-Rules)
+
+[Next: Server-Side Validations](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Server-Side-Validations)
