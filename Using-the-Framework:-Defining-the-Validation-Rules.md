@@ -1,4 +1,3 @@
-# Defining the Validation Rules
 
 Consider the below Employee class.
 
