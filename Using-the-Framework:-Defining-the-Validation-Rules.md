@@ -62,3 +62,8 @@ Below is the entire Employee class with appropriate validator attributes defined
 This configures the validation rules to be used for each field in the data entry pages of our application.
 
 Of note is **IntValidationAttribute**, whose minimum/maximum values are overridden internally as needed, depending on the scope of the Int type decorated. For example, if this attribute is decorating an `Int16` property but was defined with a maximum value more than the maximum value of an `Int16`, internally the validator shall override the defined maximum to instead use `Int16.MaxValue`.
+
+
+[Next: Home](https://github.com/johnkevincheng/ScissorValidations/wiki)
+
+[Next: Setting Up the Page](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Setting-Up-the-Page)
