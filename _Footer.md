@@ -1,1 +1,0 @@
-[Next: Setting Up the Page](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Setting-Up-the-Page)
