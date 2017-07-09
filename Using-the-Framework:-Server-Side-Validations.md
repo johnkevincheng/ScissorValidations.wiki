@@ -42,3 +42,8 @@ As a shortcut, it is also possible to let the `Validate()` function auto-assign 
 		ScissorValidations.Validator.Settings.CopyValuesOnValidate = true;
 		}
 	}
+
+
+[Previous: Setting Up the Page](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Setting-Up-the-Page)
+
+[Next: Client-Side Validations](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Client-Side-Validations)
