@@ -72,3 +72,5 @@ In case the built-in implementor is not exactly right to your needs, or you are 
 	}
 
 You may base your custom implementors from this example, doing whatever is needed for each type of validation attribute.
+
+[Previous: Client-Side Validations](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Client-Side-Validations)
