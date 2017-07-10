@@ -36,6 +36,10 @@ Similar to the `fieldMappings` on the server-side validation, the client-side re
 
 Shown in the top half is the plain BootStrap-designed row for the FirstName field. This is how a field would typically look like before the client-side validators are added. After the `InitializeClientValidators()` function has been called and the FirstName field has been found to contain a validator attribute, then the framework uses the provided implementor class to decorate the input tag with the necessary HTML attributes as required by BootStrap Validations library. The bottom half in the snippet above shows the new attributes added to the input tag with the rules for this field's validations.
 
+Below is how the client-side validations kicks in with the attributes applied.
+
+![](https://github.com/johnkevincheng/SupportFiles/blob/master/ScissorValidationsWikiFiles/clientsidevalidationsresult.PNG?raw=true)
+
 [Previous: Server-Side Validations](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Server-Side-Validations)
 
 [Next: Custom Implementors](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Custom-Implementors)
