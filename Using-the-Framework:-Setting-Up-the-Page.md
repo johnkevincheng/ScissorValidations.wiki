@@ -1,7 +1,7 @@
 # Setting Up the ASP.NET Web Page
 On the web page where we receive input for Employee details, place textboxes for each of the Employee fields. Place a button to trigger the validation on postback. Additionally, we add a Repeater control to display any validation errors found. We use BootStrap framework for the design.
 
-![](https://1.bp.blogspot.com/-aFy9CSs28aw/WVfRg5xMF9I/AAAAAAAAALk/TRSukxcxqSwQhEvfOFbct8SQrjXSfAuUACLcBGAs/s320/testpage.PNG)
+![](https://raw.githubusercontent.com/johnkevincheng/SupportFiles/master/ScissorValidationsWikiFiles/samplepage.PNG)
 
 The HTML should look like this:
 
