@@ -71,6 +71,8 @@ In case the built-in implementor is not exactly right to your needs, or you are 
         }
     }
 
+The `WebHelper.ApplyWebControlAttribute()` function takes care of adding the custom attributes for web controls. The web controls are passed into the functions as Objects, not explicit WebControl or Control. This is to keep the framework lightweight and portable.
+
 You may base your custom implementors from this example, doing whatever is needed for each type of validation attribute.
 
 [Previous: Client-Side Validations](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Client-Side-Validations)
