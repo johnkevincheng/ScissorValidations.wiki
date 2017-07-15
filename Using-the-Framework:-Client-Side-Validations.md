@@ -46,11 +46,13 @@ If using only one validation strategy, having to define the implementor every ti
 
     Validator.Settings.DefaultImplementor = new BootstrapValidationImplementor();
 
-Once we've set the default implementor to use, calling the validator initialization becomes simpler by omitting the implementor class.
+Once we've set the default implementor to use, calling the validator initialization becomes simpler by omitting the implementor class. We can still provide custom implementors anytime we need it, which shall ignore the default we've defined via the global setting.
 
     ScissorValidations.Validator.InitializeClientValidators<Employee>(fieldMappings);
 
-We can still provide custom implementors anytime we need it, which shall ignore the default we've defined via the global setting.
+versus
+
+    ScissorValidations.Validator.InitializeClientValidators<Employee, BootstrapValidationImplementor>(fieldMappings);
 
 [Previous: Server-Side Validations](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Server-Side-Validations)
 
