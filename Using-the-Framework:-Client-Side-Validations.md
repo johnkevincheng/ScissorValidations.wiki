@@ -4,7 +4,7 @@ To wire up the page input controls with the required attributes to work with Boo
 
 	protected void Page_Load(object sender, EventArgs e)
 	{
-		var fieldMappings = new Dictionary<String, WebControl>
+		var fieldMappings = new Dictionary<String, Object>
 			{
 				{"FirstName", firstNameInput},
 				{"MiddleName", middleNameInput},
