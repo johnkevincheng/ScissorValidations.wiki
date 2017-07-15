@@ -54,6 +54,8 @@ versus
 
     ScissorValidations.Validator.InitializeClientValidators<Employee, BootstrapValidationImplementor>(fieldMappings);
 
+This global setting can be configured in the global.asax for ASP.NET projects.
+
 [Previous: Server-Side Validations](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Server-Side-Validations)
 
 [Next: Custom Implementors](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Custom-Implementors)
