@@ -27,7 +27,7 @@ First, let's check the server-side validations. Best practice is to validate on 
 		}
 	}
 
-The `fieldMapping` variable defines how the class properties map to the page controls. Each element in the map holds the name of the property, and the FieldMap, which holds the page control as well as its value to be validated. The `Validate()` function returns all validation results found, which can be used as a data source for a repeater control, for example. If none are returned, then it means that the inputs passed validation based on the defined rules, and can now be safely saved.
+The `fieldMapping` variable defines how the class properties map to the page controls. Each element in the map holds the name of the property, and the value to be validated. The `Validate()` function returns all validation results found, which can be used as a data source for a repeater control, for example. If none are returned, then it means that the inputs passed validation based on the defined rules, and can now be safely saved.
 
 Below is how the validation results appear in the Repeater control.
 
