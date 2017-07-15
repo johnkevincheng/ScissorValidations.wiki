@@ -7,16 +7,16 @@ First, let's check the server-side validations. Best practice is to validate on 
 
 		var p = new Employee();
 
-		var fieldMappings = new Dictionary<String, Validator.FieldMap>
-			{
-				{"FirstName", new Validator.FieldMap(firstNameInput, firstNameInput.Text)},
-				{"MiddleName", new Validator.FieldMap(middleNameInput, middleNameInput.Text)},
-				{"LastName", new Validator.FieldMap(lastNameInput, lastNameInput.Text)},
-				{"Email", new Validator.FieldMap(emailInput, emailInput.Text)},
-				{"DateEmployed", new Validator.FieldMap(employmentDateInput, employmentDateInput.Text)},
-				{"YearsExperience", new Validator.FieldMap(yearsExperienceInput, yearsExperienceInput.Text)},
-				{"Rating", new Validator.FieldMap(ratingInput, ratingInput.Text)}
-			};
+		var fieldMappings = new Dictionary<String, String>
+		{
+			{"FirstName", firstNameInput.Text},
+			{"MiddleName", middleNameInput.Text},
+			{"LastName", lastNameInput.Text},
+			{"Email", emailInput.Text},
+			{"DateEmployed", employmentDateInput.Text},
+			{"YearsExperience", yearsExperienceInput.Text},
+			{"Rating", ratingInput.Text}
+		};
 
 		var validation = ScissorValidations.Validator.Validate(p, fieldMappings);
 
