@@ -41,9 +41,9 @@ As a shortcut, it is also possible to let the `Validate()` function auto-assign 
 	{
 		void Application_Start(object sender, EventArgs e)
 		{
-		// Code that runs on application startup
+			// Code that runs on application startup
 
-		ScissorValidations.Validator.Settings.CopyValuesOnValidate = true;
+			ScissorValidations.Validator.Settings.CopyValuesOnValidate = true;
 		}
 	}
 
