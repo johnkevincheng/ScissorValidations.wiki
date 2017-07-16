@@ -75,4 +75,4 @@ The `WebHelper.ApplyWebControlAttribute()` function takes care of adding the cus
 
 You may base your custom implementors from this example, doing whatever is needed for each type of validation attribute.
 
-[Previous: Client-Side Validations](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Framework:-Client-Side-Validations)
+[Previous: Client-Side Validations](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Library:-Client-Side-Validations)
