@@ -13,5 +13,6 @@ The primary goals of this library are:
 
 The library has similarities to .NET's built-in StringValidatorAttribute and other similar attributes, and in fact I thought I had found an out-of-the-box solution to what I wanted, but alas, this attribute is usable only for custom configuration sections. It could not be used for our own custom codes.
 
+Scissors icon by [Icons Land](http://www.icons-land.com)
 
 [Next: Defining the Rules](https://github.com/johnkevincheng/ScissorValidations/wiki/Using-the-Library:-Defining-the-Validation-Rules)
