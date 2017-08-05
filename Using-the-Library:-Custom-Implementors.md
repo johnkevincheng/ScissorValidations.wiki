@@ -1,8 +1,27 @@
-In case the built-in implementor is not exactly right to your needs, or you are using a totally different client-side validation strategies, you may use your own implementor by implementing the `IValidationImplementor` interface. The snippet below shows the contents of the `BootstrapValidationImplementor` class, which you may base your own off of (each function handles the insertion of required attributes depending on their validator types).
+In case the built-in implementor is not exactly right to your needs, or you are using a totally different client-side validation strategies, you may use your own implementor by implementing the `IValidationImplementor` interface. The snippet below shows the contents of the `BootstrapValidationImplementor` class, which you may base your own off of.
+
+The entry point for an implementor is the `AttachValidators(List<IValidatorAttribute> validators, object control)` function. This function accepts the command from the main library to decorate a control based on the validator type(s) passed to it.
 
     public class BootstrapValidationImplementor : IValidationImplementor
     {
-        public void AttachValidators(StringValidatorAttribute validator, Object control)
+        public void AttachValidators(List<IValidatorAttribute> validators, object control)
+        {
+            foreach (var validator in validators)
+            {
+                if (validator is StringValidatorAttribute)
+                    AttachValidators(validator as StringValidatorAttribute, control);
+                else if (validator is DateValidatorAttribute)
+                    AttachValidators(validator as DateValidatorAttribute, control);
+                else if (validator is IntValidatorAttribute)
+                    AttachValidators(validator as IntValidatorAttribute, control);
+                else if (validator is DoubleValidatorAttribute)
+                    AttachValidators(validator as DoubleValidatorAttribute, control);
+                else if (validator is EmailValidatorAttribute)
+                    AttachValidators(validator as EmailValidatorAttribute, control);
+            }
+        }
+
+        private void AttachValidators(StringValidatorAttribute validator, Object control)
         {
             WebHelper.ApplyWebControlAttribute(control, "minlength", validator.MinSize.ToString(CultureInfo.InvariantCulture));
             WebHelper.ApplyWebControlAttribute(control, "maxlength", validator.MaxSize.ToString(CultureInfo.InvariantCulture));
@@ -13,7 +32,7 @@ In case the built-in implementor is not exactly right to your needs, or you are 
             WebHelper.ApplyWebControlAttribute(control, "data-error", "test message");
         }
 
-        public void AttachValidators(DateValidatorAttribute validator, Object control)
+        private void AttachValidators(DateValidatorAttribute validator, Object control)
         {
             WebHelper.ApplyWebControlAttribute(control, "type", "date");
 
@@ -29,7 +48,7 @@ In case the built-in implementor is not exactly right to your needs, or you are 
             WebHelper.ApplyWebControlAttribute(control, "data-error", "test message");
         }
 
-        public void AttachValidators(IntValidatorAttribute validator, Object control)
+        private void AttachValidators(IntValidatorAttribute validator, Object control)
         {
             WebHelper.ApplyWebControlAttribute(control, "type", "number");
 
@@ -42,7 +61,7 @@ In case the built-in implementor is not exactly right to your needs, or you are 
             WebHelper.ApplyWebControlAttribute(control, "data-error", "test message");
         }
 
-        public void AttachValidators(DoubleValidatorAttribute validator, Object control)
+        private void AttachValidators(DoubleValidatorAttribute validator, Object control)
         {
             WebHelper.ApplyWebControlAttribute(control, "type", "number");
 
@@ -57,7 +76,7 @@ In case the built-in implementor is not exactly right to your needs, or you are 
             WebHelper.ApplyWebControlAttribute(control, "data-error", "test message");
         }
 
-        public void AttachValidators(EmailValidatorAttribute validator, Object control)
+        private void AttachValidators(EmailValidatorAttribute validator, Object control)
         {
             WebHelper.ApplyWebControlAttribute(control, "type", "email");
 
